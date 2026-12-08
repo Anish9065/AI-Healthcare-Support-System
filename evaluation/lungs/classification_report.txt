@@ -1,0 +1,14 @@
+Classification Report - Tuberculosis CXR
+============================================================
+
+              precision    recall  f1-score   support
+
+      Normal     0.9194    1.0000    0.9580       525
+Tuberculosis     1.0000    0.5619    0.7195       105
+
+    accuracy                         0.9270       630
+   macro avg     0.9597    0.7810    0.8388       630
+weighted avg     0.9329    0.9270    0.9183       630
+
+Average Inference Latency: 6.34 ms
+P95 Inference Latency:     6.89 ms

@@ -1,0 +1,24 @@
+{
+  "category": "skin",
+  "title": "HAM10000 Skin Lesions",
+  "num_classes": 7,
+  "test_samples": 2014,
+  "accuracy": 0.7463,
+  "precision_macro": 0.5861,
+  "recall_macro": 0.3021,
+  "f1_macro": 0.3224,
+  "precision_weighted": 0.7129,
+  "recall_weighted": 0.7463,
+  "f1_weighted": 0.6858,
+  "avg_latency_ms": 6.03,
+  "model_size_mb": 2.84,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ]
+}

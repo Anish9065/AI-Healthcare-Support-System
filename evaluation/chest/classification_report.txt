@@ -1,0 +1,14 @@
+Classification Report - Pediatric Pneumonia CXR
+============================================================
+
+              precision    recall  f1-score   support
+
+      NORMAL     0.8559    0.8632    0.8596       234
+   PNEUMONIA     0.9175    0.9128    0.9152       390
+
+    accuracy                         0.8942       624
+   macro avg     0.8867    0.8880    0.8874       624
+weighted avg     0.8944    0.8942    0.8943       624
+
+Average Inference Latency: 7.56 ms
+P95 Inference Latency:     14.44 ms

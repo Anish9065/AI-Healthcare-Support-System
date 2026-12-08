@@ -1,0 +1,19 @@
+{
+  "category": "chest",
+  "title": "Pediatric Pneumonia CXR",
+  "num_classes": 2,
+  "test_samples": 624,
+  "accuracy": 0.8942,
+  "precision_macro": 0.8867,
+  "recall_macro": 0.888,
+  "f1_macro": 0.8874,
+  "precision_weighted": 0.8944,
+  "recall_weighted": 0.8942,
+  "f1_weighted": 0.8943,
+  "avg_latency_ms": 7.56,
+  "model_size_mb": 2.83,
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ]
+}

@@ -1,0 +1,17 @@
+Classification Report - Diabetic Retinopathy
+============================================================
+
+                precision    recall  f1-score   support
+
+          Mild     0.2881    0.6071    0.3908        56
+      Moderate     0.6466    0.5000    0.5639       150
+         No_DR     0.8513    0.9926    0.9165       271
+Proliferate_DR     0.0000    0.0000    0.0000        44
+        Severe     0.0000    0.0000    0.0000        29
+
+      accuracy                         0.6873       550
+     macro avg     0.3572    0.4200    0.3742       550
+  weighted avg     0.6251    0.6873    0.6452       550
+
+Average Inference Latency: 4.17 ms
+P95 Inference Latency:     4.68 ms

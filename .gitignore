@@ -1,0 +1,35 @@
+# Secrets and API credentials (NEVER commit)
+.kaggle/
+kaggle.json
+.env
+*.pem
+*.key
+
+# Large medical image datasets (~11 GB; reproduce via scripts/download_datasets.py)
+datasets/
+*.zip
+*.tar.gz
+
+# Intermediate Ultralytics training runs (final checkpoints are in models/)
+runs/
+runs_*/
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS & IDE clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/

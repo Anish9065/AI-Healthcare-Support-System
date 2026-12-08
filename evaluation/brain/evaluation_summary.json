@@ -1,0 +1,21 @@
+{
+  "category": "brain",
+  "title": "Brain Tumor MRI",
+  "num_classes": 4,
+  "test_samples": 1600,
+  "accuracy": 0.8706,
+  "precision_macro": 0.875,
+  "recall_macro": 0.8706,
+  "f1_macro": 0.8708,
+  "precision_weighted": 0.875,
+  "recall_weighted": 0.8706,
+  "f1_weighted": 0.8708,
+  "avg_latency_ms": 3.94,
+  "model_size_mb": 2.83,
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ]
+}

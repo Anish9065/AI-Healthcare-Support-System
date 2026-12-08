@@ -1,0 +1,22 @@
+{
+  "category": "eye",
+  "title": "Diabetic Retinopathy",
+  "num_classes": 5,
+  "test_samples": 550,
+  "accuracy": 0.6873,
+  "precision_macro": 0.3572,
+  "recall_macro": 0.42,
+  "f1_macro": 0.3742,
+  "precision_weighted": 0.6251,
+  "recall_weighted": 0.6873,
+  "f1_weighted": 0.6452,
+  "avg_latency_ms": 4.17,
+  "model_size_mb": 2.83,
+  "classes": [
+    "Mild",
+    "Moderate",
+    "No_DR",
+    "Proliferate_DR",
+    "Severe"
+  ]
+}
